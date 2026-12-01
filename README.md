@@ -37,7 +37,7 @@ npm install
 
 TypeScript は 6 系に据え置き。以下が TS 7 に対応したら上げる。
 
-- `svelte-check`（4.7.7）: peerDependencies が `typescript: ^5.0.0 || ^6.0.0` で、型チェックに TypeScript の JS API（Language Service）を使うため、JS API を持たない TS 7 では動かない
+- `svelte-check`（4.7.9）: peerDependencies が `typescript: ^5.0.0 || ^6.0.0` で、型チェックに TypeScript の JS API（Language Service）を使うため、JS API を持たない TS 7 では動かない
 
 ## 見た目
 
