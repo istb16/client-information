@@ -5,6 +5,8 @@
     "types": ["vitest/globals"]
   },
 
+  "contentMappers": [{ "package": "@sveltejs/ts-content-mapper" }],
+
   "include": ["src/**/*"],
   "exclude": ["node_modules/*", "__sapper__/*", "public/*"]
 }
