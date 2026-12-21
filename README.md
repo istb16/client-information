@@ -6,7 +6,7 @@
 
 | カテゴリ | 技術 |
 |---|---|
-| フロントエンド | [Svelte 5](https://svelte.dev/) + TypeScript 6 |
+| フロントエンド | [Svelte 5](https://svelte.dev/) + TypeScript 7 |
 | スタイル | カスタムCSS（tk3 apps の共通の土台 `tk-base.css` の上に重ねる） |
 | ビルドツール | Vite 8 |
 | テスト | Vitest 5 + Testing Library |
@@ -35,9 +35,7 @@ npm install
 
 ## TypeScript のバージョン
 
-TypeScript は 6 系に据え置き。以下が TS 7 に対応したら上げる。
-
-- `svelte-check`（4.7.9）: peerDependencies が `typescript: ^5.0.0 || ^6.0.0` で、型チェックに TypeScript の JS API（Language Service）を使うため、JS API を持たない TS 7 では動かない
+TypeScript は 7 系（ネイティブ版の tsc）を使う。`svelte-check`（4.8.0 から）は TypeScript 7.1 以降を試験的に扱い、Svelte ファイルは `tsconfig.json` の `contentMappers` に書いた `@sveltejs/ts-content-mapper` を通して型チェックする。この指定を外すと、TypeScript 7 では Svelte ファイルが型チェックされない。
 
 ## 見た目
 
