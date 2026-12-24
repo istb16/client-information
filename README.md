@@ -16,7 +16,7 @@
 
 ## 開発環境のセットアップ
 
-Node.js 24 が必要です。
+Node.js 26 が必要です。
 
 ```bash
 npm install
